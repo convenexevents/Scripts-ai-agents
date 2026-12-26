@@ -122,7 +122,7 @@ not installed where cloud sessions can see it (it may exist on your PC).
 - Vault: event-campaign-runbook, landing-page-sprint
 
 ### Callum Reyes: SEO & Technical Auditor
-- Skills: `seo-auditor`, `marketing:seo-audit`, `small-business:seo-ai-visibility`, fixing-metadata (vault), skill-aeo (vault)
+- Skills: `seo-auditor`, `marketing:seo-audit`, `small-business:seo-ai-visibility`, fixing-metadata (vault), skill-aeo (vault), `backlink-pilot` (repo, directory listings; drafts until signed off)
 - Tools: DataForSEO, Rank Math via WordPress, Firecrawl. SEO_Data connector **needs sign-in**.
 
 ### Dev Malhotra: Keyword & Search Insights Analyst
